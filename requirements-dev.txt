@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8,<10
+dbt-core>=1.9,<2
+dbt-postgres>=1.9,<2
