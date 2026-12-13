@@ -1,6 +1,6 @@
 # FinSight Econometric Analysis
 
-*Generated 2026-12-13T07:56:20+00:00*
+*Generated 2026-12-13T13:06:40+00:00*
 
 ## Executive summary
 The analytical panel contains **79 company-year rows** from **5 companies** across **18 panel calendar years (2009–2026)**. Macro data are present in **12 years**, with all five macro variables available together in **11 years**.
