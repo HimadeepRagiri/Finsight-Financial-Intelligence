@@ -689,7 +689,7 @@ Each reporting tool is intentionally designed around a different analytical purp
 ### 1. Excel Analysis Workbench
 
 **File:** [`excel/FinSight_Excel_Analysis_Workbench.xlsx`](excel/FinSight_Excel_Analysis_Workbench.xlsx)  
-**Documentation:** [`excel/README.md`](excel/README.md)
+**Documentation:** [`excel/FinSight_Excel_README.md`](excel/FinSight_Excel_README.md)
 
 Excel is the spreadsheet-oriented financial analysis layer. It combines company-level historical analysis, peer benchmarking, formula-driven statements and ratios, interactive PivotTables, and a scenario-based DCF model.
 
@@ -744,12 +744,12 @@ If the Pivot Analysis summaries do not update after Power Query completes, refre
 
 #### Additional Excel documentation
 
-The dedicated [Excel README](excel/README.md) documents all seven analysis sheets, workbook data tables, formulas, refresh configuration, screenshots, DCF assumptions, and troubleshooting.
+The dedicated [Excel README](excel/FinSight_Excel_README.md) documents all seven analysis sheets, workbook data tables, formulas, refresh configuration, screenshots, DCF assumptions, and troubleshooting.
 
 ### 2. Power BI — Corporate Performance Intelligence
 
 **File:** [`powerbi/FinSight_Corporate_Performance_Intelligence.pbix`](powerbi/FinSight_Corporate_Performance_Intelligence.pbix)  
-**Documentation:** [`powerbi/README.md`](powerbi/README.md)
+**Documentation:** [`powerbi/FinSight_PowerBI_README.md`](powerbi/FinSight_PowerBI_README.md)
 
 Power BI is the interactive business intelligence layer. Its emphasis is corporate performance monitoring, company-level financial drill-down, dynamic peer ranking, cash-flow and financial-health analysis, and macroeconomic context.
 
@@ -788,12 +788,12 @@ The model separates fiscal-year filtering for company results from calendar-year
 
 The PBIX is a local Power BI Desktop deliverable. After downloading and opening it, users should select **Home → Refresh** to retrieve the latest published Google Sheets data. The upstream workflow does not automatically refresh a downloaded local PBIX, and this repository does not include a Power BI Service publication or a cloud refresh schedule.
 
-The dedicated [Power BI README](powerbi/README.md) documents the report pages, Power Query queries, data model, DAX measure categories, visual design, refresh steps, and troubleshooting.
+The dedicated [Power BI README](powerbi/FinSight_PowerBI_README.md) documents the report pages, Power Query queries, data model, DAX measure categories, visual design, refresh steps, and troubleshooting.
 
 ### 3. Tableau — Financial and Macroeconomic Analytics
 
 **Workbook:** [`tableau/FinSight_Financial_and_Macroeconomic_Analytics.twb`](tableau/FinSight_Financial_and_Macroeconomic_Analytics.twb)  
-**Documentation:** [`tableau/README.md`](tableau/README.md)  
+**Documentation:** [`tableau/FinSight_Tableau_README.md`](tableau/FinSight_Tableau_README.md)  
 **Interactive view:** [Open FinSight on Tableau Public](https://public.tableau.com/views/finsight/01-BigTechFinancialLandscape?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 Tableau focuses on visual storytelling and exploratory analysis rather than repeating the Excel and Power BI layouts. The three dashboards cover historical corporate performance, the macroeconomic landscape, and company-versus-economy relationships.
@@ -1426,9 +1426,9 @@ Each reporting application has its own README with implementation-level details,
 
 | Documentation | Covers |
 |---|---|
-| [Excel README](excel/README.md) | All 11 worksheets, four Power Query tables, dashboard screenshots, formulas, PivotTables, DCF assumptions, refresh-on-open behavior, and troubleshooting. |
-| [Power BI README](powerbi/README.md) | Five report pages, seven Power Query queries, nine model tables, relationship design, DAX measure categories, screenshots, and manual refresh. |
-| [Tableau README](tableau/README.md) | Three dashboards, 15 analytical worksheets, one supporting worksheet, four data sources, three parameters, calculated fields, connection design, and Tableau Public considerations. |
+| [Excel README](excel/FinSight_Excel_README.md) | All 11 worksheets, four Power Query tables, dashboard screenshots, formulas, PivotTables, DCF assumptions, refresh-on-open behavior, and troubleshooting. |
+| [Power BI README](powerbi/FinSight_PowerBI_README.md) | Five report pages, seven Power Query queries, nine model tables, relationship design, DAX measure categories, screenshots, and manual refresh. |
+| [Tableau README](tableau/FinSight_Tableau_README.md) | Three dashboards, 15 analytical worksheets, one supporting worksheet, four data sources, three parameters, calculated fields, connection design, and Tableau Public considerations. |
 | [Econometric report](reports/econometrics_summary.md) | Current panel coverage, descriptive statistics, regression estimates, diagnostics, inference sensitivity, and limitations. |
 | [SQL analysis queries](sql/financial_analysis_queries.sql) | Reusable SQL for raw fact inspection, joins, aggregates, window functions, financial marts, macro context, and validation. |
 | [Centralized workflow](.github/workflows/finsight.yml) | CI triggers, test gate, production refresh conditions, secrets, pipeline sequence, and generated artifact commits. |
