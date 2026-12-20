@@ -1,6 +1,6 @@
 # FinSight Econometric Analysis
 
-*Generated 2026-12-14T07:05:48+00:00*
+*Generated 2026-12-20T20:37:00+00:00*
 
 ## Executive summary
 The analytical panel contains **79 company-year rows** from **5 companies** across **18 panel calendar years (2009–2026)**. Macro data are present in **12 years**, with all five macro variables available together in **11 years**.
@@ -35,7 +35,7 @@ The analysis combines company fixed effects, year-clustered inference, single-fa
 | Revenue growth (pp) | 73 | 21.508 | 23.380 | 15.090 | -8.827 | 125.855 |
 | Operating margin (pp) | 79 | 24.699 | 14.229 | 27.178 | 0.200 | 62.418 |
 | Federal funds rate (pp) | 58 | 2.091 | 1.851 | 1.683 | 0.080 | 5.143 |
-| 10-year Treasury yield (pp) | 58 | 2.746 | 1.146 | 2.329 | 0.889 | 4.581 |
+| 10-year Treasury yield (pp) | 58 | 2.746 | 1.146 | 2.329 | 0.889 | 4.588 |
 | Unemployment rate (pp) | 58 | 4.622 | 1.226 | 4.264 | 3.625 | 8.100 |
 | Inflation, year over year (pp) | 53 | 3.143 | 1.900 | 2.634 | 1.253 | 7.991 |
 | Real GDP growth, year over year (pp) | 53 | 2.446 | 1.869 | 2.458 | -2.081 | 6.268 |
